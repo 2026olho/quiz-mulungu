@@ -1,4 +1,1 @@
-# ￼
-Você conhece Mulungu?
-
-quiz-mulungu
+# quiz-mulungu
